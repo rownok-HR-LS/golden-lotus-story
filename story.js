@@ -1,7 +1,7 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
 "updated": "29 December 2026",
-"now": "The open city: real Khulna streets, river and railway, with plain houses. You can walk it.",
+"now": "The open city is laid out: real Khulna streets, river and railway, with plain houses. You can walk its streets. Detail comes street by street.",
 "next": "Mission 5, Ice, made playable in the finished ice factory.",
 "waiting": "Chhoto's face. He stays out of the game until it is approved.",
 "places": [
@@ -48,7 +48,11 @@ STORY = {
    "He brings the news."
   ]
  ],
- "true": "The jail, the date, the sealed roads, the six guards and the bath were reported. The joke about the tea is imagined."
+ "true": "The jail, the date, the sealed roads, the six guards and the bath were reported. The joke about the tea is imagined.",
+ "pic": [
+  "img/city.jpg",
+  "The city from the river, 29 December 2026"
+ ]
 }
 ] },
 { "name": "Ranga Chora", "years": "about 1955 to 1975", "beats": [
@@ -129,7 +133,11 @@ STORY = {
   ]
  ],
  "true": "He came to Khulna as a boy and worked for the porters. The passenger and the old porter are imagined.",
- "written": 2
+ "written": 2,
+ "pic2": [
+  "img/station.jpg",
+  "The old station, still in plain blocks"
+ ]
 },
 {
  "m": 2,
@@ -176,7 +184,11 @@ STORY = {
  ],
  "true": "The rail thefts and the nickname were reported. Kana and the fight are invented.",
  "no": "Kana and his boys have no lines yet.",
- "written": 1
+ "written": 1,
+ "pic": [
+  "img/yard.jpg",
+  "The rail yard on its real lines"
+ ]
 },
 {
  "t": "1971",
@@ -290,7 +302,11 @@ STORY = {
  ],
  "true": "The takeover in 1982 was reported. Majhi, the old sardar and the fight itself are invented.",
  "no": "Majhi has no lines yet.",
- "written": 1
+ "written": 1,
+ "pic": [
+  "img/quay.jpg",
+  "The river quay and its warehouses"
+ ]
 },
 {
  "t": "The Useful Man",
@@ -600,7 +616,11 @@ STORY = {
   ]
  ],
  "true": "The wedding and the song are told as local legend. The guests are not named, because we found no source that names them.",
- "written": 2
+ "written": 2,
+ "pic": [
+  "img/swarnakamal.jpg",
+  "Swarnakamal behind its wall, still plain"
+ ]
 },
 {
  "t": "The Lawyer",
@@ -670,7 +690,11 @@ STORY = {
   ]
  ],
  "true": "Both cases are real. Khalid went to the ghat on the night of 15 to 16 May 1999, and one account mentions sweets. The words are imagined. The killing is only a glimpse, never played.",
- "written": 2
+ "written": 2,
+ "pic2": [
+  "img/market.jpg",
+  "New Market, still in plain blocks"
+ ]
 },
 {
  "t": "The River Gives Back",

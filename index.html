@@ -96,7 +96,7 @@ a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .parts .s1::before{background:var(--part)}.parts .s2::before{background:var(--gold)}
 .parts b{font-weight:500}.parts span{color:var(--soft)}
 .pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
-figure{margin:0}figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
+.pics figure:only-child{max-width:660px}figure{margin:0}figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
 figcaption{font-size:14px;color:var(--soft);margin-top:5px}
 footer{color:var(--soft);font-size:15px}footer p{max-width:80ch}footer p+p{margin-top:6px}
 @media(max-width:600px){
@@ -147,7 +147,7 @@ const talk=b=>`<div class="two"><div class="exp">${txt('What it means',b.why)}${
 const beat=b=>b.m?`<article class="beat m" id="m${b.m}"><div class="top"><time><span class="no">${b.m}</span>${e(b.y)}</time><div><h3>${e(b.t)}<span lang="bn">${e(b.bn)}</span></h3><p>${e(b.s)}</p>
 <div class="meta"><span>You are ${e(b.you)}</span><span>${e(b.where)}</span><span>${e(b.fight)}</span><span>${TAG[b.k]}</span></div>
 <ul class="parts">${part('Place',b.place)}${part('People',b.people)}${part('Playable',b.play)}</ul></div></div>${b.pic||b.pic2?`<div class="pics">${pic(b.pic)}${pic(b.pic2)}</div>`:''}${talk(b)}</article>`
-:`<article class="beat" id="p${b.sc[0]}"><time>${e(b.y)}, ${TAG[b.k].toLowerCase()}</time><h3>${e(b.t)}<span lang="bn">${e(b.bn)}</span></h3><p class="lead">${e(b.s)}</p>${talk(b)}</article>`;
+:`<article class="beat" id="p${b.sc[0]}"><time>${e(b.y)}, ${TAG[b.k].toLowerCase()}</time><h3>${e(b.t)}<span lang="bn">${e(b.bn)}</span></h3><p class="lead">${e(b.s)}</p>${b.pic?`<div class="pics">${pic(b.pic)}</div>`:''}${talk(b)}</article>`;
 const draw=d=>{
  const ms=d.chapters.flatMap(c=>c.beats).filter(b=>b.m).sort((a,b)=>a.m-b.m);
  $('when').textContent='Updated '+d.updated+'.';
