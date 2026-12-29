@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Golden Lotus story</title>
+<meta name="description" content="Golden Lotus: the story and dialogue of the game, in order. Working draft for story review.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b2226;--land:#17383a;--line:#2b5452;--ink:#eef3ea;--soft:#a9c4b8;--gold:#e9b949;--part:#5f9c8c;--none:#2b5452}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Anek Bangla','Nirmala UI','Segoe UI',sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:700}
+h1 span{display:block;font-size:.56em;font-weight:500;color:var(--soft);margin-top:6px}
+h2{font-size:clamp(25px,3.6vw,34px);line-height:1.1;font-weight:700}
+img{display:block;max-width:100%}
+.band{padding:clamp(22px,3.4vw,44px) max(4vw,16px)}
+.in{max-width:1160px;margin:auto}
+nav{position:sticky;top:0;z-index:5;background:#0b2226;border-bottom:1px solid var(--line);padding:9px max(4vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+select,nav button{font:inherit;font-size:16px;color:var(--ink);background:var(--land);border:1px solid var(--line);border-radius:6px;height:42px;padding:0 12px}
+select{flex:1 1 220px;max-width:430px}
+.lang{display:flex}.lang button{border-radius:0;margin-left:-1px;cursor:pointer}.lang button:first-child{border-radius:6px 0 0 6px;margin:0}.lang button:last-child{border-radius:0 6px 6px 0}
+.lang [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d1604;font-weight:500}
+select:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.ppl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 34px;margin-top:16px}.ppl b{display:block;font-weight:700}.ppl p{color:#d3e0d6;font-size:16px}
+header{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between}
+header p{max-width:44ch;color:var(--soft)}
+header b{color:var(--ink);font-weight:500}
+
+.scroll{overflow-x:auto;background:var(--land)}
+.map{position:relative;min-width:680px;max-width:1500px;margin:auto}
+.map img{width:100%}
+.river{position:absolute;left:78%;top:20%;transform:rotate(90deg);transform-origin:0 0;color:var(--soft);font-size:16px;white-space:nowrap}
+.pin{position:absolute;width:0;height:0}
+.pin::before{content:"";position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #0b2226}
+.pin div{position:absolute;top:-17px;left:16px;display:flex;gap:5px;align-items:center;white-space:nowrap;background:#0b2226;border-radius:18px;padding:3px 5px 3px 12px;font-size:15px;font-weight:500}
+.pin.l div{left:auto;right:16px}
+.pin a{min-width:28px;height:28px;line-height:29px;border-radius:14px;text-align:center;background:var(--gold);color:#1d1604;font-weight:700;text-decoration:none}
+.pin .nm{background:none;color:var(--ink);font-weight:500;border-radius:4px;padding-right:3px}.pin .nm:hover,.pin .nm:focus-visible{background:none;text-decoration:underline}
+.pin a:not(.nm):hover,.pin a:not(.nm):focus-visible{background:#fff}
+a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+
+.sum{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr) 172px;gap:14px;align-items:center}
+.row b{font-weight:700}.row em{font-style:normal;color:var(--soft);font-size:15px}
+.cells{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+.cells i{height:24px;border-radius:3px;background:var(--none)}
+.cells i.s1{background:var(--part)}.cells i.s2{background:var(--gold)}
+.cells span{text-align:center;color:var(--soft);font-size:14px;line-height:1}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;color:var(--soft);font-size:15px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;background:var(--none)}
+.key .s1::before{background:var(--part)}.key .s2::before{background:var(--gold)}
+
+.now{background:var(--gold);color:#1d1604}
+.now .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px 34px}
+.now b{display:block;font-size:20px;line-height:1.2;margin-bottom:3px}
+
+.ch{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:46px 0 16px}
+.ch:first-child{margin-top:0}.ch span{color:var(--soft)}
+.beat{padding:22px 0 30px;border-top:1px solid var(--line)}
+.beat time{display:block;color:var(--soft);font-size:15px}
+.beat h3{font-size:24px;font-weight:700;line-height:1.2}
+.beat h3 span{font-weight:400;color:var(--soft);margin-left:8px}
+.beat p{max-width:66ch}
+.lead{color:#d3e0d6;margin-top:5px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 34px;margin-top:18px;align-items:start}
+.exp{position:sticky;top:78px;max-height:calc(100vh - 92px);overflow-y:auto;scrollbar-width:thin;padding-bottom:8px;scrollbar-color:var(--line) transparent;font-size:16px}
+.exp h4,.talk h4{margin:16px 0 2px;font-size:16px;font-weight:700;color:var(--gold)}.exp h4:first-child{margin-top:0}
+.exp dl{margin:0}.exp dt{font-weight:700;margin-top:5px}.exp dd{margin:0;color:#d3e0d6}
+.talk{background:#0f2b2e;border-radius:6px;padding:6px 20px 20px}
+.talk h4{margin-top:16px;color:var(--soft)}
+.talk p{margin-top:11px}.talk b{display:block;font-size:14px;font-weight:700;color:var(--gold);line-height:1.3}
+.talk .b{display:block;font-size:18px;line-height:1.5}.talk .e{display:block}
+.talk b .b,.talk b .e{display:inline;font-size:15px}.both .talk b .b+.e{font-size:14px;margin-left:7px;font-weight:500}
+.both .talk .b+.e{font-size:15.5px;color:var(--soft);line-height:1.45}
+.talk .act,.talk i{font-style:italic;color:var(--soft)}
+.talk .act .b{font-size:16px}
+.talk .play,.talk .screen{border-radius:4px;padding:9px 13px 10px;background:var(--line)}
+.talk .screen{background:#000;text-align:center}.talk .screen .b,.talk .screen .e{white-space:pre-line}
+.talk u{text-decoration:none;font-size:13px;color:#0b2226;background:var(--part);border-radius:3px;padding:1px 6px;margin-left:7px;font-weight:500}
+.bn .e,.en .b{display:none!important}
+.m{background:var(--land);border:0;margin:14px 0 26px;padding:22px 24px 26px;border-radius:6px}
+.m time{color:var(--gold);font-weight:500}
+.top{display:grid;grid-template-columns:86px minmax(0,1fr);gap:18px}.m .no{display:block;font-size:54px;line-height:.95;font-weight:700;color:var(--gold)}
+.m h3{font-size:28px;line-height:1.15}
+.m p{color:var(--ink);margin-top:8px}
+.meta{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:8px;color:var(--soft);font-size:15px}
+.parts{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:7px}
+.parts li{display:grid;grid-template-columns:14px 76px minmax(0,1fr);gap:10px;align-items:baseline;font-size:16px;line-height:1.35}
+.parts li::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--none);align-self:start;margin-top:3px}
+.parts .s1::before{background:var(--part)}.parts .s2::before{background:var(--gold)}
+.parts b{font-weight:500}.parts span{color:var(--soft)}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
+figure{margin:0}figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
+figcaption{font-size:14px;color:var(--soft);margin-top:5px}
+footer{color:var(--soft);font-size:15px}footer p{max-width:80ch}footer p+p{margin-top:6px}
+@media(max-width:600px){
+ .row{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.row .cells{grid-column:1/-1;grid-row:2}
+ .m{padding:18px 14px}.top{grid-template-columns:minmax(0,1fr);gap:6px}.m .no{display:inline;font-size:34px;margin-right:10px}.talk{padding:4px 14px 16px}
+}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.exp{position:static;max-height:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="band"><header class="in">
+  <h1>Golden Lotus<span lang="bn">স্বর্ণকমল</span></h1>
+  <p>The true story of Ershad Sikder of Khulna, in order, with every line of dialogue, what it means, and how far each part of the game is built. Working draft for story review. <b id="when"></b></p>
+</header></div>
+<div class="scroll"><div class="map" id="map"><img src="img/map-night.jpg" width="1920" height="1152" alt="Map of the walkable part of Khulna: streets, railway and the Bhairab river"><span class="river">Bhairab River</span></div></div>
+<div class="band"><div class="in sum" id="sum"></div></div>
+<div class="band now"><div class="in" id="now"></div></div>
+<div class="band"><div class="in"><h2>The people</h2><div class="ppl" id="people"></div></div></div>
+<nav><div class="in"><select id="jump" aria-label="Go to a part of the story"></select><div class="lang" id="lang" role="group" aria-label="Language of the dialogue"><button data-l="both">Both</button><button data-l="bn" lang="bn">বাংলা</button><button data-l="en">English</button></div></div></nav>
+<main class="band"><div class="in both" id="story"></div></main>
+<footer class="band"><div class="in">
+  <p>True event: it happened, and the small details of the scene are invented. Reported claim: one source or witness says so. Invented: made for the game.</p>
+  <p>In the dialogue, “reported” marks a line whose content a source reported. Every other line is imagined. The Barishal and Khulna speech is a draft, until people from there correct it.</p>
+  <p>Streets, railway and water on the map: © OpenStreetMap contributors. Every house is invented.</p>
+</div></footer>
+<script src="script.js"></script>
+<script>
+var STORY;
+{
+const $=id=>document.getElementById(id),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const TAG={real:'True event',reported:'Reported claim',invented:'Invented'},WORD=['not started','rough or partly made','finished'];
+let last='';
+const part=(n,[s,t])=>`<li class="s${s}"><b>${n}</b><span>${e(t)}</span></li>`;
+const pic=p=>p?`<figure><img src="${e(p[0])}" alt="${e(p[1])}" loading="lazy"><figcaption>${e(p[1])}</figcaption></figure>`:'';
+const rich=s=>e(s).replace(/&#42;&#42;|\*\*/g,'').replace(/^\*\(([\s\S]*)\)\*$/,'$1').replace(/\*(.+?)\*/g,'<i>$1</i>'),nice=s=>/[a-z]/.test(s)?s:s.toLowerCase().replace(/(^|\s)\w/g,c=>c.toUpperCase());
+const two=(bn,en)=>`<span class="b" lang="bn">${bn}</span><span class="e">${en}</span>`;
+const say=l=>{const w=two(rich(l.bn[1]),rich(l.en[1])),r=l.r?`<u>${l.r==='yes'?'reported':'reported, '+e(l.r)}</u>`:'';
+ if(l.k==='say')return`<p><b>${two(e(l.bn[0]),e(nice(l.en[0])))}${r}</b>${w}</p>`;
+ if(l.k==='play')return`<p class="play"><b>${two('খেলা','You do')}</b>${w}</p>`;
+ if(l.k==='screen')return`<p class="screen"><b>${two('পর্দায় লেখা','On the screen')}</b>${w}</p>`;
+ if(l.k==='act')return`<p class="act">${w}${r}</p>`;
+ return l.en[1].startsWith('**')?`<h4>${w}</h4>`:`<p>${w.replace(/>- /g,'>')}</p>`};
+const SUB={2:'Khulna station',19:'Three watchmen',20:'The ice factory',22:'No one picks up',23:'11 August 1999',26:'Two visits',27:'One minute past midnight'};
+const list=(h,a)=>a?`<h4>${h}</h4><dl>${a.map(([n,t])=>`<dt>${e(n)}</dt><dd>${e(t)}</dd>`).join('')}</dl>`:'',txt=(h,s)=>s?`<h4>${h}</h4><p>${e(s)}</p>`:'';
+const talk=b=>`<div class="two"><div class="exp">${txt('What it means',b.why)}${txt('What you do',b.do)}${list('Who is here',b.who)}${list('Words to know',b.words)}${txt('True or invented',b.true)}</div>
+<div class="talk"><h4>The dialogue</h4>${b.no?`<p class="act">${e(b.no)}</p>`:''}${b.sc.map(i=>(b.sc.length>1?`<h4>${SUB[i]}</h4>`:'')+(SCRIPT[i]||[]).map(say).join('')).join('')}</div></div>`;
+const beat=b=>b.m?`<article class="beat m" id="m${b.m}"><div class="top"><time><span class="no">${b.m}</span>${e(b.y)}</time><div><h3>${e(b.t)}<span lang="bn">${e(b.bn)}</span></h3><p>${e(b.s)}</p>
+<div class="meta"><span>You are ${e(b.you)}</span><span>${e(b.where)}</span><span>${e(b.fight)}</span><span>${TAG[b.k]}</span></div>
+<ul class="parts">${part('Place',b.place)}${part('People',b.people)}${part('Playable',b.play)}</ul></div></div>${b.pic||b.pic2?`<div class="pics">${pic(b.pic)}${pic(b.pic2)}</div>`:''}${talk(b)}</article>`
+:`<article class="beat" id="p${b.sc[0]}"><time>${e(b.y)}, ${TAG[b.k].toLowerCase()}</time><h3>${e(b.t)}<span lang="bn">${e(b.bn)}</span></h3><p class="lead">${e(b.s)}</p>${talk(b)}</article>`;
+const draw=d=>{
+ const ms=d.chapters.flatMap(c=>c.beats).filter(b=>b.m).sort((a,b)=>a.m-b.m);
+ $('when').textContent='Updated '+d.updated+'.';
+ $('map').querySelectorAll('.pin').forEach(p=>p.remove());
+ $('map').insertAdjacentHTML('beforeend',d.places.map(p=>`<div class="pin ${p.side==='l'?'l':''}" style="left:${(p.x+1280)/19.2}%;top:${(p.y+512)/11.52}%"><div><a class="nm" href="#m${p.m[0]}">${e(p.name)}</a>${p.m.map(n=>`<a href="#m${n}" aria-label="Mission ${n}, ${e(ms[n-1].t)}">${n}</a>`).join('')}</div></div>`).join(''));
+ const row=(n,get)=>{const v=ms.map(get),f=v.filter(s=>s===2).length,r=v.filter(s=>s===1).length;return`<div class="row"><b>${n}</b><div class="cells" role="img" aria-label="${v.map((s,i)=>`Mission ${i+1} ${WORD[s]}`).join(', ')}">${v.map((s,i)=>`<i class="s${s}" title="${i+1} ${e(ms[i].t)}: ${WORD[s]}"></i>`).join('')}</div><em>${f?f+' finished':''}${f&&r?', ':''}${r?r+' begun':''}${f||r?'':'none yet'}</em></div>`};
+ $('sum').innerHTML=`<h2>10 missions, ${ms.filter(b=>b.play[0]===2).length||'none'} playable yet</h2><div>`+`<div class="row"><span></span><div class="cells" aria-hidden="true">${ms.map(b=>`<span>${b.m}</span>`).join('')}</div><span></span></div></div>`
+  +row('Written',b=>b.written)+row('Place',b=>b.place[0])+row('People',b=>b.people[0])+row('Playable',b=>b.play[0])+`<div class="key"><span class="s2">Finished</span><span class="s1">Rough or partly made</span><span>Not started</span></div>`;
+ $('now').innerHTML=[['Being built now',d.now],['Suggested next',d.next],['Waiting for approval',d.waiting]].filter(x=>x[1]).map(([a,b])=>`<p><b>${a}</b>${e(b)}</p>`).join('');
+ $('people').innerHTML=d.people.map(([n,t])=>`<p><b>${e(n)}</b>${e(t)}</p>`).join('');
+ $('jump').innerHTML='<option value="">Go to a part of the story</option>'+d.chapters.map(c=>`<optgroup label="${e(c.name)}">${c.beats.map(b=>`<option value="${b.m?'m'+b.m:'p'+b.sc[0]}">${b.m?'Mission '+b.m+': ':''}${e(b.t)}</option>`).join('')}</optgroup>`).join('');
+ $('story').innerHTML=d.chapters.map(c=>`<div class="ch"><h2>${e(c.name)}</h2><span>${e(c.years)}</span></div>${c.beats.map(beat).join('')}`).join('');
+};
+// On the PC where the game is built, story.js is read again every 20 seconds, so the page follows the work. It also opens by double-click, with no server.
+const load=()=>{const s=document.createElement('script');s.src='story.js?'+Date.now();
+ s.onload=()=>{s.remove();const n=JSON.stringify(STORY);if(n===last)return;const first=!last;last=n;draw(STORY);if(first&&/^#m\d+$/.test(location.hash))document.querySelector(location.hash)?.scrollIntoView()};
+ s.onerror=()=>{s.remove();if(!last)$('story').textContent='The story file could not be read.'};document.head.append(s)};
+$('jump').onchange=ev=>{const v=ev.target.value;if(v)$(v).scrollIntoView();ev.target.value=''};
+const lang=l=>{const top=[...document.querySelectorAll('.talk p')].find(p=>p.getBoundingClientRect().top>70),y=top&&top.getBoundingClientRect().top;$('story').className='in '+l;$('lang').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));if(top&&scrollY>$('story').offsetTop)scrollBy({top:top.getBoundingClientRect().top-y,behavior:'instant'});try{localStorage.setItem('gl-lang',l)}catch{}};
+$('lang').onclick=ev=>ev.target.dataset.l&&lang(ev.target.dataset.l);
+let mine='both';try{mine=localStorage.getItem('gl-lang')||mine}catch{}lang(/^(both|bn|en)$/.test(mine)?mine:'both');
+load();if(location.hostname==='localhost')setInterval(load,20000);
+}
+</script>
+</body>
+</html>
