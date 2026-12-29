@@ -1,8 +1,8 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
 "updated": "30 December 2026",
-"now": "Mission 5, Ice, can be played from start to end, with choices. It speaks in subtitles for now. Voices come at the end.",
-"next": "To be decided. The missions will be played in story order, 1 to 10.",
+"now": "The game opens in the whole city. You walk freely as Ershad, or choose a place on the map. A gold mark leads to Mission 5, Ice, which can be played from start to end, with choices and subtitles.",
+"next": "Finish Ice completely: Bangla voices, better sounds, and the last small faults. Then the other missions, in story order.",
 "waiting": "Chhoto's face. He stays out of the game until it is approved.",
 "places": [
 {"name":"Old station","x":-90,"y":295,"m":[1],"side":"l"},
