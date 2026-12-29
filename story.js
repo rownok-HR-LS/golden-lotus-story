@@ -1,8 +1,8 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
 "updated": "30 December 2026",
-"now": "The game opens in the whole city. You walk freely as Ershad, or choose a place on the map. A gold mark leads to Mission 5, Ice, which can be played from start to end, with choices and subtitles.",
-"next": "Finish Ice completely: Bangla voices, better sounds, and the last small faults. Then the other missions, in story order.",
+"now": "The game opens in the whole city. You walk freely as Ershad, or choose a place on the map. Hold Shift to run. The houses, shops and walls have been rebuilt from a study of real Khulna. A gold mark leads to Mission 5, Ice, which can be played from start to end, with choices and subtitles.",
+"next": "Finish Ice completely: Bangla voices, better sounds, more real ground, and the last small faults. Then the other missions, in story order.",
 "waiting": "Chhoto's face. He stays out of the game until it is approved.",
 "places": [
 {"name":"Old station","x":-90,"y":295,"m":[1],"side":"l"},
@@ -51,7 +51,7 @@ STORY = {
  "true": "The jail, the date, the sealed roads, the six guards and the bath were reported. The joke about the tea is imagined.",
  "pic": [
   "img/city.jpg",
-  "The city from the river, 29 December 2026"
+  "A shop street by the river, rebuilt 30 December 2026"
  ]
 }
 ] },
@@ -304,8 +304,8 @@ STORY = {
  "no": "Majhi has no lines yet.",
  "written": 1,
  "pic": [
-  "img/quay.jpg",
-  "The river quay and its warehouses"
+  "img/run-quay.jpg",
+  "Ershad runs along the quay past the ice factory, 30 December 2026"
  ]
 },
 {
