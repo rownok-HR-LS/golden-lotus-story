@@ -1,8 +1,8 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
-"updated": "29 December 2026",
-"now": "The open city is laid out: real Khulna streets, river and railway, with plain houses. You can walk its streets. Detail comes street by street.",
-"next": "Mission 5, Ice, made playable in the finished ice factory.",
+"updated": "30 December 2026",
+"now": "Mission 5, Ice, can be played from start to end, with choices. It speaks in subtitles for now. Voices come at the end.",
+"next": "To be decided. The missions will be played in story order, 1 to 10.",
 "waiting": "Chhoto's face. He stays out of the game until it is approved.",
 "places": [
 {"name":"Old station","x":-90,"y":295,"m":[1],"side":"l"},
@@ -434,12 +434,12 @@ STORY = {
  "fight": "No fight",
  "s": "Fish rots without ice, so the man who owns the ice owns the traders. Ershad sits in Rafiq's chair, orders tea and asks about his family. Nobody touches him.",
  "pic": [
-  "img/rafiq.jpg",
-  "Ershad in Rafiq's chair, with Rafiq standing"
+  "img/ice-lift.jpg",
+  "Rafiq lifts his father's picture off the wall"
  ],
  "pic2": [
-  "img/hall.jpg",
-  "The ice hall"
+  "img/ice-pass.jpg",
+  "He leaves with it. Ershad does not turn round"
  ],
  "place": [
   2,
@@ -447,17 +447,17 @@ STORY = {
  ],
  "people": [
   1,
-  "Ershad, Rafiq, Nure Alam and the debtor are made. Chhoto's face waits for approval"
+  "Ershad, Rafiq, Nure Alam and the trader are in it. Chhoto's face waits for approval"
  ],
  "play": [
-  0,
-  "Suggested next"
+  2,
+  "Playable from start to end, with subtitles"
  ],
  "sc": [
   12
  ],
  "why": "The most frightening scene has no violence. Without ice the fish rots in hours, so the man with the ice owns every trader. Ershad only asks, \"How is your family?\" and Rafiq understands. He leaves his own factory with one photograph.",
- "do": "You are Ershad. You sit in his chair, order tea and choose how hard to press. Then you tell the traders where ice is sold now.",
+ "do": "You are Ershad. You walk in, sit in his chair and choose three times how hard to press. The more Rafiq fears you, the less he tells you. If he leaves in silence, you must find out yourself why the machine stopped. Then you tell the trader the new price.",
  "who": [
   [
    "Rafiq",
