@@ -1,8 +1,8 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
  "updated": "30 December 2026",
- "now": "The whole city is open. You walk freely as Ershad, hold Shift to run, and gold marks lead to the missions at their true places. Missions 1 to 8 are now built: the old station and the rail yard as a boy, Ghats 4 and 5, the toll, Ice, the ambush with The Door, The Song and Khalid. Each one has been played from start to end by a test. Most of the new scenes have not been judged by eye yet.",
- "next": "Missions 9 and 10: No One Comes, One Minute Past Midnight. Then looking at every new scene, and Bangla voices.",
+ "now": "The whole city is open. You walk freely as Ershad, hold Shift to run, and gold marks lead to the missions at their true places. All ten missions are now built, from the old station in 1967 to the last night in 2004. Each one has been played from start to end by a test. Most of the new scenes have not been judged by eye yet.",
+ "next": "Looking at every new scene by eye and correcting it. Then Bangla voices.",
  "waiting": "Chhoto's face. He stays out of the game until it is approved.",
  "places": [
   {
@@ -232,7 +232,7 @@ STORY = {
      "written": 2,
      "pic2": [
       "img/station.jpg",
-      "The old station, still in plain blocks"
+      "An early picture of the old station. It has been built since"
      ]
     },
     {
@@ -724,7 +724,7 @@ STORY = {
      "written": 2,
      "pic": [
       "img/swarnakamal.jpg",
-      "Swarnakamal behind its wall, still plain"
+      "An early picture of Swarnakamal. The wedding yard has been added since"
      ]
     },
     {
@@ -802,7 +802,7 @@ STORY = {
      "written": 2,
      "pic2": [
       "img/market.jpg",
-      "New Market, still in plain blocks"
+      "An early picture of New Market. It has shops, a gate and a street now"
      ]
     },
     {
@@ -835,23 +835,23 @@ STORY = {
      "fight": "The last fight. Boss: Chhoto, who is invented",
      "s": "You whistle and nobody comes. You ring powerful friends, and each call is shorter than the last. On 11 August he is taken into custody, which is true.",
      "place": [
-      1,
-      "River, quay and godowns stand in plain blocks"
+      2,
+      "The street, the quay, the ice hall and an invented room in Swarnakamal"
      ],
      "people": [
       1,
-      "Ershad is made. Chhoto's face waits for approval"
+      "Ershad is made. The grown Chhoto wears a borrowed face for now"
      ],
      "play": [
-      0,
-      "Not started"
+      1,
+      "Playable from start to end. Not judged by eye yet"
      ],
      "sc": [
       22,
       23
      ],
      "why": "Everything you learned stops working. Your whistle is not answered, your fear button does nothing, and your friends are not at home. He believes the last friend, because it had always been true before. When he turns to Nure Alam, nobody stands on his left.",
-     "do": "The last fight, almost alone, against Chhoto and men who used to be yours. Then you choose telephone numbers, one after another.",
+     "do": "You collect the toll yourself, and it comes to two notes. You whistle under the lamp, then in the ice hall. Chhoto answers with his own whistle. You have eighteen rounds. If you win, you choose whether to lower the gun. Then you ring four numbers, in any order.",
      "who": [
       [
        "Chhoto",
@@ -863,7 +863,7 @@ STORY = {
       ]
      ],
      "true": "He was taken into custody, reported as 11 August 1999, and the factory was later torn down. Whether he was arrested or gave himself up is disputed. The fight, Chhoto and the calls are invented.",
-     "no": "The fight and Chhoto have no lines yet.",
+     "no": "The rooms of the house, the toll walk, the lines of the fight and Chhoto are invented.",
      "written": 1
     }
    ]
@@ -883,23 +883,23 @@ STORY = {
      "fight": "No fight",
      "s": "Nure Alam tells the police what he saw: 24 killings. Then two last visits and the walk. There is no way to turn around, only to go slower.",
      "place": [
-      0,
-      "The jail is not started"
+      2,
+      "Police room, court, visiting room, cell, jail yard, gate and grave. Their look is our own idea"
      ],
      "people": [
-      1,
-      "Ershad and Nure Alam are made. The rest are not"
+      2,
+      "All made. The faces of the families are invented"
      ],
      "play": [
-      0,
-      "Not started"
+      1,
+      "Playable from start to end. Not judged by eye yet"
      ],
      "sc": [
       24
      ],
      "name": "The Man by the Wall",
      "why": "Nure Alam finally speaks. He remembers small things: a man who wanted to be home for dinner, a lawyer who wanted tea. He also admits his shame, that he spoke only when the harm reached his own family.",
-     "do": "You walk back through empty places from earlier in the game and find what you remember. Your skills are crossed out, one by one.",
+     "do": "You walk back through empty places from earlier in the game: the steel door, the telephone, the gate of New Market, the wedding microphone. At each one you touch what you remember.",
      "who": [
       [
        "The officer",
@@ -970,7 +970,7 @@ STORY = {
       "ending"
      ],
      "why": "Six short pictures with almost no words. His brother repeats the old porter’s advice: \"Bend your knees.\" The family sits with the papers. One of the mothers still sets a plate. In the end the palace is broken by men who are paid by the day.",
-     "do": "You watch. The game ends here, the same way every time.",
+     "do": "You watch. The story ends here, the same way every time. Then the city opens again, and you are a porter in it.",
      "words": [
       [
        "Tutpara",
