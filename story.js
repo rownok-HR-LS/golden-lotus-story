@@ -1,8 +1,8 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
  "updated": "30 December 2026",
- "now": "The whole city is open. You walk freely as Ershad, hold Shift to run, and gold marks lead to the missions at their true places. Missions 1 to 6 are now built: the old station and the rail yard as a boy, Ghats 4 and 5, the toll, Ice, and the ambush with The Door. Each one has been played from start to end by a test. Most of the new scenes have not been judged by eye yet.",
- "next": "Missions 7 to 10 in story order: The Song, Khalid, No One Comes, One Minute Past Midnight. Then looking at every new scene, and Bangla voices.",
+ "now": "The whole city is open. You walk freely as Ershad, hold Shift to run, and gold marks lead to the missions at their true places. Missions 1 to 8 are now built: the old station and the rail yard as a boy, Ghats 4 and 5, the toll, Ice, the ambush with The Door, The Song and Khalid. Each one has been played from start to end by a test. Most of the new scenes have not been judged by eye yet.",
+ "next": "Missions 9 and 10: No One Comes, One Minute Past Midnight. Then looking at every new scene, and Bangla voices.",
  "waiting": "Chhoto's face. He stays out of the game until it is approved.",
  "places": [
   {
@@ -698,29 +698,29 @@ STORY = {
      "fight": "No fight",
      "s": "His eldest son's wedding. He takes the microphone and sings about dying and leaving everything behind. You stand by the wall and count the people who know.",
      "place": [
-      1,
-      "The outside stands in plain blocks. No rooms yet"
+      2,
+      "The wedding yard: tent, stage, lights, cooking pots. The rooms of the house are not made"
      ],
      "people": [
-      1,
-      "Ershad and Nure Alam are made. The guests are not"
+      2,
+      "Ershad, Nure Alam and the invented guests are made"
      ],
      "play": [
-      0,
-      "Not started"
+      1,
+      "Playable from start to end. Not judged by eye yet"
      ],
      "sc": [
       17
      ],
      "why": "The top of his life. Officials, police and rich men eat at his table while he sings about dying and leaving everything. He even calls himself a thief, and they laugh. Nure Alam counts the guests who know the truth.",
-     "do": "You are Nure Alam by the wall. Look around and find who is not smiling.",
+     "do": "You are Nure Alam. You make your round: the gate, the cooking pots, the microphone. A police officer asks what you think about, and you choose the answer. Then, while he sings, you look from face to face and find the twelve who know.",
      "words": [
       [
        "Ami To Morei Jabo",
        "\"I will surely die\", the song he is remembered for"
       ]
      ],
-     "true": "The wedding and the song are told as local legend. The guests are not named, because we found no source that names them.",
+     "true": "The wedding and the song are told as local legend. The guests are not named, because we found no source that names them. The round, the officer and the twelve faces are invented. The song itself is not heard yet, because we need permission to use it.",
      "written": 2,
      "pic": [
       "img/swarnakamal.jpg",
@@ -771,23 +771,23 @@ STORY = {
       "The factory's steel door"
      ],
      "place": [
-      1,
-      "The factory is finished. New Market stands in plain blocks"
+      2,
+      "New Market has shops, a gate and a street to walk. The factory is finished"
      ],
      "people": [
-      1,
-      "Nure Alam is made. Insaf and Khalid are not"
+      2,
+      "All made. The faces of the real victims are invented"
      ],
      "play": [
-      0,
-      "Not started"
+      1,
+      "Playable from start to end. Not judged by eye yet"
      ],
      "sc": [
       19,
       20
      ],
      "why": "First you spend a night with three ordinary guards who share tea and feed a dog. They are not rivals and not rich. Then Khalid comes to the factory because he will not look afraid, and he says to Ershad’s face what the city only whispers. This murder ends everything.",
-     "do": "You walk Insaf’s round and check the locks. Later you are Nure Alam, and for three seconds he will not obey you.",
+     "do": "You walk Insaf’s round with a torch and pull the locks of four shops. Later you are Nure Alam. You carry the sweets to the table and bring the guest in from the quay. Afterwards, for some seconds, he will not obey you.",
      "who": [
       [
        "Insaf, Kamal, Khaleq",
