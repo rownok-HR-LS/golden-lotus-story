@@ -1,9 +1,9 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
  "updated": "30 December 2026",
- "now": "The whole city is open. You walk freely as Ershad, hold Shift to run, and gold marks lead to the missions at their true places. All ten missions are now built, from the old station in 1967 to the last night in 2004. Each one has been played from start to end by a test. Most of the new scenes have not been judged by eye yet.",
- "next": "Looking at every new scene by eye and correcting it. Then Bangla voices.",
- "waiting": "Chhoto's face. He stays out of the game until it is approved.",
+ "now": "The whole city is open. All ten missions run from start to end in story order, from the old station in 1967 to the last night in 2004, and their main scenes have now been looked at and corrected: faces, clothes, light and camera. New in the streets: painted cycle rickshaws, built from a 1979 survey of Khulna. You can call one, get in, and ride to the next mission. A passenger launch comes up the river, and people talk as you pass.",
+ "next": "Day and night in the open city. A second look at the scenes with small faults left. Then Bangla voices.",
+ "waiting": "Chhoto's face, and the choice of how the Bangla voices are made. The rickshaw driver's lines are imagined and need the story guide's eye.",
  "places": [
   {
    "name": "Old station",
