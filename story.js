@@ -1,9 +1,9 @@
 // The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
- "updated": "30 December 2026",
- "now": "The whole city is open. All ten missions run from start to end in story order, from the old station in 1967 to the last night in 2004, and their main scenes have now been looked at and corrected: faces, clothes, light and camera. New in the streets: painted cycle rickshaws, built from a 1979 survey of Khulna. You can call one, get in, and ride to the next mission. A passenger launch comes up the river, and people talk as you pass.",
- "next": "Day and night in the open city. A second look at the scenes with small faults left. Then Bangla voices.",
- "waiting": "Chhoto's face, and the choice of how the Bangla voices are made. The rickshaw driver's lines are imagined and need the story guide's eye.",
+ "updated": "31 December 2026",
+ "now": "The 11 short scenes between the missions are built, from the two brothers in the flooded field to the lawyer at the gate. With them the whole story can be played in order inside the open city. The quay also changes with his life now: he carries sacks as a poor man, takes \"his share\" as a commissioner, and at the end he is a porter again.",
+ "next": "Rownok plays from the beginning and judges the new fight and the short scenes. Then more to do in the open city, and Bangla voices.",
+ "waiting": "Chhoto's face, how the Bangla voices are made, and day and night in the open city. The lines marked invented in the new scenes need the story guide's eye.",
  "places": [
   {
    "name": "Old station",
@@ -179,7 +179,15 @@ STORY = {
        "Brother"
       ]
      ],
-     "true": "Almost nothing is recorded of his childhood. The scene is imagined, and the screen says so."
+     "true": "Almost nothing is recorded of his childhood. The scene is imagined, and the screen says so.",
+     "game": [
+      2,
+      "Built. Fetch the basket, catch three fish, lose them, share one bowl of rice. It opens Mission 1"
+     ],
+     "pic": [
+      "img/field.jpg",
+      "The flooded field, in the game"
+     ]
     },
     {
      "m": 1,
@@ -205,7 +213,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Played by Rownok, corrected, waits for a second look"
      ],
      "sc": [
       2
@@ -255,13 +263,13 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Played by Rownok, the fight is new, waits for a second look"
      ],
      "sc": [
       3
      ],
      "why": "He learns that stealing pays better than work, and that people who fear you do not laugh. \"Nobody saw me,\" he says. \"Same thing, for now,\" says the boss.",
-     "do": "You crawl past a guard, lift rail iron and carry it out. Then comes the first fight, against Kana and his boys with iron bars.",
+     "do": "You crawl past a guard, lift rail iron and carry it out. Then comes the first fight, against Kana and his boys: fists, sticks and iron bars.",
      "who": [
       [
        "The gang boss",
@@ -302,7 +310,15 @@ STORY = {
        "The year of Bangladesh’s war of independence"
       ]
      ],
-     "true": "We found nothing about what he did in the war. The scene is imagined, and the screen says so."
+     "true": "We found nothing about what he did in the war. The scene is imagined, and the screen says so.",
+     "game": [
+      2,
+      "Built. Search an empty station for food"
+     ],
+     "pic": [
+      "img/war.jpg",
+      "The empty platform, in the game"
+     ]
     },
     {
      "t": "The Wedding",
@@ -321,7 +337,15 @@ STORY = {
        "His first wife. She marries him when he has nothing."
       ]
      ],
-     "true": "The marriage in 1973 was reported. The talk is imagined."
+     "true": "The marriage in 1973 was reported. The talk is imagined.",
+     "game": [
+      2,
+      "Built. Watch, listen to him sing, stay as long as you like"
+     ],
+     "pic": [
+      "img/wedding.jpg",
+      "The yard behind the station, in the game"
+     ]
     }
    ]
   },
@@ -350,7 +374,15 @@ STORY = {
        "A gang or force"
       ]
      ],
-     "true": "The gang and its name were reported. This meeting is imagined."
+     "true": "The gang and its name were reported. This meeting is imagined.",
+     "game": [
+      2,
+      "Built. Give four men their places"
+     ],
+     "pic": [
+      "img/blades.jpg",
+      "The shed behind the station, in the game"
+     ]
     },
     {
      "m": 3,
@@ -372,7 +404,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       7
@@ -423,7 +455,15 @@ STORY = {
        "Warm and polite. He never finishes a dangerous sentence. No real leader is named."
       ]
      ],
-     "true": "He joined the Jatiya Party under the military ruler. The talk over tea is imagined."
+     "true": "He joined the Jatiya Party under the military ruler. The talk over tea is imagined.",
+     "game": [
+      2,
+      "Built. Lead a march past the police to the stage"
+     ],
+     "pic": [
+      "img/useful.jpg",
+      "The march on the port road, in the game"
+     ]
     },
     {
      "m": 4,
@@ -445,7 +485,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       9
@@ -504,7 +544,15 @@ STORY = {
        "The elected head of a city ward"
       ]
      ],
-     "true": "He was elected ward commissioner in 1988. These scenes are imagined."
+     "true": "He was elected ward commissioner in 1988. These scenes are imagined.",
+     "game": [
+      2,
+      "Built. Mend the drain, settle a quarrel, pay for a burial"
+     ],
+     "pic": [
+      "img/vote.jpg",
+      "The flooded lane, in the game"
+     ]
     },
     {
      "t": "The Shipman",
@@ -523,7 +571,15 @@ STORY = {
        "A former ship’s hand, now the bodyguard. In the end he is the main witness."
       ]
      ],
-     "true": "He was the bodyguard and later the witness. The date, about 1989, comes from one account. The talk is imagined."
+     "true": "He was the bodyguard and later the witness. The date, about 1989, comes from one account. The talk is imagined.",
+     "game": [
+      2,
+      "Built. You are Nure Alam: walk behind him and say the right thing"
+     ],
+     "pic": [
+      "img/shipman.jpg",
+      "The ghat at dusk, in the game"
+     ]
     },
     {
      "m": 5,
@@ -597,7 +653,15 @@ STORY = {
        "Flowers put round the neck of an honoured guest"
       ]
      ],
-     "true": "He joined the BNP when it came to power. The scene is imagined."
+     "true": "He joined the BNP when it came to power. The scene is imagined.",
+     "game": [
+      2,
+      "Built. A new portrait goes up. Walk to your usual chair"
+     ],
+     "pic": [
+      "img/garland.jpg",
+      "The party hall, in the game"
+     ]
     },
     {
      "m": 6,
@@ -623,7 +687,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       14
@@ -672,7 +736,15 @@ STORY = {
        "Golden Lotus. The name of the house and of this game"
       ]
      ],
-     "true": "The house was real. People spoke of secret rooms and many guns; one weapon was reported found."
+     "true": "The house was real. People spoke of secret rooms and many guns; one weapon was reported found.",
+     "game": [
+      2,
+      "Built. Your brother comes to the gate"
+     ],
+     "pic": [
+      "img/house.jpg",
+      "Swarnakamal with its gate lights on, in the game"
+     ]
     },
     {
      "t": "The Third Garland",
@@ -685,7 +757,15 @@ STORY = {
      ],
      "why": "His third party, and the first time a hall does not clap. A voice at the back says \"Even him?\" and nobody points out who spoke. Fear has started to leak.",
      "do": "You wait for the applause. It is thin.",
-     "true": "He joined the Awami League after 1996 and was soon expelled. The voice and the talk are imagined."
+     "true": "He joined the Awami League after 1996 and was soon expelled. The voice and the talk are imagined.",
+     "game": [
+      2,
+      "Built. A scene to watch"
+     ],
+     "pic": [
+      "img/third.jpg",
+      "Nobody looks at him, in the game"
+     ]
     },
     {
      "m": 7,
@@ -707,7 +787,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       17
@@ -748,7 +828,15 @@ STORY = {
        "Forced to make the call, according to the bodyguard."
       ]
      ],
-     "true": "A real case. This account comes from Nure Alam’s statement. Nothing we found shows the suspicion was true. The words are imagined."
+     "true": "A real case. This account comes from Nure Alam’s statement. Nothing we found shows the suspicion was true. The words are imagined.",
+     "game": [
+      2,
+      "Built. A scene to watch. Nothing of what happened to him is shown"
+     ],
+     "pic": [
+      "img/lawyer.jpg",
+      "The bicycle at the gate, in the game"
+     ]
     }
    ]
   },
@@ -780,7 +868,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       19,
@@ -844,7 +932,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       22,
@@ -892,7 +980,7 @@ STORY = {
      ],
      "play": [
       1,
-      "Playable from start to end. Not judged by eye yet"
+      "Playable from start to end. Waits for Rownok to play and judge it"
      ],
      "sc": [
       24
