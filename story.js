@@ -1,18 +1,50 @@
 // The story page reads this file. Change "fresh" (what is new), "made", "left" (what remains) and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
- "updated": "31 December 2026",
+ "updated": "31 December 2026, evening",
  "fresh": [
   {
-   "t": "New ground",
-   "s": "Cracked asphalt, brick laid in a herringbone, mud, puddles, grass and stones. Before, it was one flat surface.",
+   "t": "A new city",
+   "s": "4,333 houses of twenty kinds, from thatch huts to shops with balconies. Plaster has broken off, brick shows, and washing hangs on the roofs.",
    "pic": [
-    "img/brick-lane.jpg",
-    "A brick lane behind the river road"
+    "img/rooftops.jpg",
+    "Over the roofs of the old town"
    ]
   },
   {
-   "t": "A river that moves",
-   "s": "It has waves, foam and a current. The quay now has its steel wall, with old tyres hung out for the boats.",
+   "t": "Rain and storms",
+   "s": "Puddles grow, the road mirrors the sky, and people open umbrellas or hurry home. In a storm the thunder comes later the farther away the lightning struck.",
+   "pic": [
+    "img/rain-road.jpg",
+    "The river road in the rain"
+   ]
+  },
+  {
+   "t": "Evening and night",
+   "s": "The sky goes on glowing after sunset, then the lamps come on and the moon rises. Wet streets shine under the shop lights.",
+   "pic": [
+    "img/night-rain.jpg",
+    "A shop street on a wet night"
+   ]
+  },
+  {
+   "t": "Cooking fires",
+   "s": "Clay stoves burn behind the poorer houses at dawn, noon and dusk, and their smoke drifts between the walls.",
+   "pic": [
+    "img/stove.jpg",
+    "Rice on the fire at dusk"
+   ]
+  },
+  {
+   "t": "The land around Khulna",
+   "s": "Beyond the last houses there are now rice fields, water and 728 villages under palm trees.",
+   "pic": [
+    "img/fields.jpg",
+    "Rice fields and villages behind the town"
+   ]
+  },
+  {
+   "t": "New ground and a river that moves",
+   "s": "Cracked asphalt, brick lanes, mud and grass. The river has waves and a current, and turns brown and rough in bad weather.",
    "pic": [
     "img/quay-wall.jpg",
     "The ice factory and the quay, seen from the water"
@@ -27,32 +59,44 @@ STORY = {
    ]
   },
   {
-   "t": "A fuller city",
-   "s": "1,351 more trees, clouds, parked rickshaws, bicycles, baskets and benches. More people and more rickshaws are on the roads.",
+   "t": "Passengers",
+   "s": "People at the landings call you over. Take them across the water and they pay you when they step out.",
    "pic": [
-    "img/river-road.jpg",
-    "The river road in the morning"
+    "img/ferry.jpg",
+    "An old man crosses with Ershad at the paddle"
+   ]
+  },
+  {
+   "t": "Animals",
+   "s": "Cows and goats graze in the yards and hens scratch around the stoves. Dogs and crows live in the streets, and they move off when you come too fast.",
+   "pic": [
+    "img/animals.jpg",
+    "A cow, a goat and hens beside a kitchen"
+   ]
+  },
+  {
+   "t": "One man, three ages",
+   "s": "Ershad is smooth-faced when he marries in 1973, heavy and sure of himself in the nineties, and grey and lined in the prison of 2004.",
+   "pic": [
+    "img/ages.jpg",
+    "1973, the nineties and 2004"
+   ]
+  },
+  {
+   "t": "The wedding, finished",
+   "s": "Khodeja wears a red sari with a gold border and glass bangles. Ershad sings, and his fingers rest on the keys of a harmonium.",
+   "pic": [
+    "img/wedding-song.jpg",
+    "Khodeja and Ershad on their wedding day"
    ]
   },
   {
    "t": "Lathi khela",
-   "s": "The old stick play, in a ring by the river road, with a drummer and a crowd. The first to touch the other five times wins, and nobody is hurt. This one is still being tested.",
+   "s": "The old stick play, in a ring by the river road, with a drummer and a crowd. The first to touch the other five times wins, and nobody is hurt.",
    "pic": [
     "img/lathi.jpg",
     "A bout with the porter while the crowd claps"
    ]
-  },
-  {
-   "t": "Bangla voices",
-   "s": "795 lines are spoken by computer voices. They are a first draft, and nobody from Khulna or Barishal has checked them yet."
-  },
-  {
-   "t": "Eight skills, and men of his own",
-   "s": "Fights teach Ershad new skills, and his own men come when he whistles. Near the end of the story he loses the skills again."
-  },
-  {
-   "t": "Day and night",
-   "s": "The sun comes up over the river and goes down behind the railway. Lamps are lit in the evening, and sometimes the current fails. The evening light is still being adjusted."
   }
  ],
  "made": [
@@ -74,21 +118,29 @@ STORY = {
   ],
   [
    "Things to do in the city",
-   "Walk, run and climb. Ride a rickshaw, carry sacks for pay, drink tea, face four street gangs, and use the map to travel."
+   "Walk, run and climb. Ride a rickshaw, row a nouka, take people across for pay, play lathi khela, carry sacks for pay, drink tea, face four street gangs, and use the map to travel."
+  ],
+  [
+   "Skills and his own men",
+   "Fights teach Ershad eight skills, and his own men come when he whistles. Near the end of the story he loses the skills again."
+  ],
+  [
+   "Voices",
+   "819 lines are spoken by computer voices in Bangla. They are a first draft, and nobody from Khulna or Barishal has checked them yet."
   ],
   [
    "Tested so far",
-   "Automatic tests played all missions and short scenes from start to end, before the new ground went in. By hand, two missions have been played."
+   "Automatic tests played all 21 parts, 10 missions and 11 short scenes, from start to end twice without a fault. By hand, two missions have been played."
   ]
  ],
  "left": [
   [
    "Before the next version",
-   "Play every mission again on the new ground. Finish testing the nouka and the lathi khela. Finish the evening light. Repair small faults in clothes and hands."
+   "Repair the last small faults in clothes and hands. Try the fight, the boat and the climbing with real hands on the keys. Listen to the voices and the animal sounds."
   ],
   [
    "To make it better",
-   "An older face for Ershad in his last years, a face of his own for Chhoto, and more detail in the far parts of the city."
+   "A face of his own for Chhoto."
   ],
   [
    "From the story guide",
@@ -1188,4 +1240,4 @@ STORY = {
    ]
   }
  ]
-};
+}
