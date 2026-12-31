@@ -1,9 +1,108 @@
-// The story page reads this file. Change "now", "next", "waiting" and each mission's place, people and play (0 not started, 1 partly, 2 finished).
+// The story page reads this file. Change "fresh" (what is new), "made", "left" (what remains) and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
  "updated": "31 December 2026",
- "now": "The 11 short scenes between the missions are built, from the two brothers in the flooded field to the lawyer at the gate. With them the whole story can be played in order inside the open city. The quay also changes with his life now: he carries sacks as a poor man, takes \"his share\" as a commissioner, and at the end he is a porter again.",
- "next": "Rownok plays from the beginning and judges the new fight and the short scenes. Then more to do in the open city, and Bangla voices.",
- "waiting": "Chhoto's face, how the Bangla voices are made, and day and night in the open city. The lines marked invented in the new scenes need the story guide's eye.",
+ "fresh": [
+  {
+   "t": "New ground",
+   "s": "Cracked asphalt, brick laid in a herringbone, mud, puddles, grass and stones. Before, it was one flat surface.",
+   "pic": [
+    "img/brick-lane.jpg",
+    "A brick lane behind the river road"
+   ]
+  },
+  {
+   "t": "A river that moves",
+   "s": "It has waves, foam and a current. The quay now has its steel wall, with old tyres hung out for the boats.",
+   "pic": [
+    "img/quay-wall.jpg",
+    "The ice factory and the quay, seen from the water"
+   ]
+  },
+  {
+   "t": "A nouka you can row",
+   "s": "Step in at one of four landings along the quay and paddle. The boat tilts with your weight and with the waves.",
+   "pic": [
+    "img/nouka.jpg",
+    "Ershad rows past the warehouses"
+   ]
+  },
+  {
+   "t": "A fuller city",
+   "s": "1,351 more trees, clouds, parked rickshaws, bicycles, baskets and benches. More people and more rickshaws are on the roads.",
+   "pic": [
+    "img/river-road.jpg",
+    "The river road in the morning"
+   ]
+  },
+  {
+   "t": "Lathi khela",
+   "s": "The old stick play, in a ring by the river road, with a drummer and a crowd. The first to touch the other five times wins, and nobody is hurt. This one is still being tested.",
+   "pic": [
+    "img/lathi.jpg",
+    "A bout with the porter while the crowd claps"
+   ]
+  },
+  {
+   "t": "Bangla voices",
+   "s": "795 lines are spoken by computer voices. They are a first draft, and nobody from Khulna or Barishal has checked them yet."
+  },
+  {
+   "t": "Eight skills, and men of his own",
+   "s": "Fights teach Ershad new skills, and his own men come when he whistles. Near the end of the story he loses the skills again."
+  },
+  {
+   "t": "Day and night",
+   "s": "The sun comes up over the river and goes down behind the railway. Lamps are lit in the evening, and sometimes the current fails. The evening light is still being adjusted."
+  }
+ ],
+ "made": [
+  [
+   "The story",
+   "10 missions in the order of his life, and 11 short scenes between them. Every line is written in Bangla and English, further down on this page."
+  ],
+  [
+   "The city",
+   "The river side of Khulna as an open world, laid out from the real street map: the Bhairab, the ghats, the old station, the rail yard, the ice factory and New Market."
+  ],
+  [
+   "The people",
+   "The main people have faces of their own, all of them invented. In the streets people walk, sit, talk, carry sacks and greet him."
+  ],
+  [
+   "The fights",
+   "Hands, sticks, blades and guns, slow and heavy. You never fight a person who really lived: the rival gangs are invented."
+  ],
+  [
+   "Things to do in the city",
+   "Walk, run and climb. Ride a rickshaw, carry sacks for pay, drink tea, face four street gangs, and use the map to travel."
+  ],
+  [
+   "Tested so far",
+   "Automatic tests played all missions and short scenes from start to end, before the new ground went in. By hand, two missions have been played."
+  ]
+ ],
+ "left": [
+  [
+   "Before the next version",
+   "Play every mission again on the new ground. Finish testing the nouka and the lathi khela. Finish the evening light. Repair small faults in clothes and hands."
+  ],
+  [
+   "To make it better",
+   "An older face for Ershad in his last years, a face of his own for Chhoto, and more detail in the far parts of the city."
+  ],
+  [
+   "From the story guide",
+   "Read the lines in the short scenes. Most of them are imagined, and every one that comes from a source is marked “reported”."
+  ],
+  [
+   "From a Khulna or Barishal speaker",
+   "Correct the dialect and listen to the voices."
+  ],
+  [
+   "Before anybody outside plays it",
+   "Check the facts against court papers and old newspapers, and try the game on other computers."
+  ]
+ ],
  "places": [
   {
    "name": "Old station",

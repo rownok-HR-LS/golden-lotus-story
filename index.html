@@ -57,8 +57,10 @@ a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .key .s1::before{background:var(--part)}.key .s2::before{background:var(--gold)}
 
 .now{background:var(--gold);color:#1d1604}
+#new,#made{background:none;color:var(--ink)}#new b,#made b{color:var(--gold)}#new p,#made p{color:#d3e0d6}
 .now .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px 34px}
-.now b{display:block;font-size:20px;line-height:1.2;margin-bottom:3px}
+.now h2{grid-column:1/-1}.now b{display:block;font-size:20px;line-height:1.2;margin-bottom:3px}
+.new{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))!important;gap:26px 30px!important}.new img{margin-bottom:10px}.new p{max-width:58ch}
 
 .ch{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:46px 0 16px}
 .ch:first-child{margin-top:0}.ch span{color:var(--soft)}
@@ -114,7 +116,9 @@ footer{color:var(--soft);font-size:15px}footer p{max-width:80ch}footer p+p{margi
 </header></div>
 <div class="scroll"><div class="map" id="map"><img src="img/map-night.jpg" width="1920" height="1152" alt="Map of the walkable part of Khulna: streets, railway and the Bhairab river"><span class="river">Bhairab River</span></div></div>
 <div class="band"><div class="in sum" id="sum"></div></div>
-<div class="band now"><div class="in" id="now"></div></div>
+<div class="band now" id="new"><div class="in new" id="fresh"></div></div>
+<div class="band now" id="made"><div class="in" id="done"></div></div>
+<div class="band now" id="remains"><div class="in" id="left"></div></div>
 <div class="band"><div class="in"><h2>The people</h2><div class="ppl" id="people"></div></div></div>
 <nav><div class="in"><select id="jump" aria-label="Go to a part of the story"></select><div class="lang" id="lang" role="group" aria-label="Language of the dialogue"><button data-l="both">Both</button><button data-l="bn" lang="bn">বাংলা</button><button data-l="en">English</button></div></div></nav>
 <main class="band"><div class="in both" id="story"></div></main>
@@ -156,7 +160,9 @@ const draw=d=>{
  const row=(n,get)=>{const v=ms.map(get),f=v.filter(s=>s===2).length,r=v.filter(s=>s===1).length;return`<div class="row"><b>${n}</b><div class="cells" role="img" aria-label="${v.map((s,i)=>`Mission ${i+1} ${WORD[s]}`).join(', ')}">${v.map((s,i)=>`<i class="s${s}" title="${i+1} ${e(ms[i].t)}: ${WORD[s]}"></i>`).join('')}</div><em>${f?f+' finished':''}${f&&r?', ':''}${r?r+' begun':''}${f||r?'':'none yet'}</em></div>`};
  $('sum').innerHTML=`<h2>10 missions, ${(n=>n===ms.length?'all of them playable':n?n+' playable so far':'none playable yet')(ms.filter(b=>/^Playable from start/.test(b.play[1])).length)}</h2><div>`+`<div class="row"><span></span><div class="cells" aria-hidden="true">${ms.map(b=>`<span>${b.m}</span>`).join('')}</div><span></span></div></div>`
   +row('Written',b=>b.written)+row('Place',b=>b.place[0])+row('People',b=>b.people[0])+row('Playable',b=>b.play[0])+`<div class="key"><span class="s2">Finished</span><span class="s1">Rough or partly made</span><span>Not started</span></div>`;
- $('now').innerHTML=[['Being built now',d.now],['Suggested next',d.next],['Waiting for approval',d.waiting]].filter(x=>x[1]).map(([a,b])=>`<p><b>${a}</b>${e(b)}</p>`).join('');
+ $('fresh').innerHTML='<h2>What is new</h2>'+d.fresh.map(x=>`<div>${x.pic?`<figure><img src="${e(x.pic[0])}" alt="${e(x.pic[1])}" loading="lazy"></figure>`:''}<p><b>${e(x.t)}</b>${e(x.s)}</p></div>`).join('');
+ const block=(h,l)=>`<h2>${h}</h2>`+l.map(([t,x])=>`<p><b>${e(t)}</b>${e(x)}</p>`).join('');
+ $('done').innerHTML=block('Made so far',d.made);$('left').innerHTML=block('What remains',d.left);
  $('people').innerHTML=d.people.map(([n,t])=>`<p><b>${e(n)}</b>${e(t)}</p>`).join('');
  $('jump').innerHTML='<option value="">Go to a part of the story</option>'+d.chapters.map(c=>`<optgroup label="${e(c.name)}">${c.beats.map(b=>`<option value="${b.m?'m'+b.m:'p'+b.sc[0]}">${b.m?'Mission '+b.m+': ':''}${e(b.t)}</option>`).join('')}</optgroup>`).join('');
  $('story').innerHTML=d.chapters.map(c=>`<div class="ch"><h2>${e(c.name)}</h2><span>${e(c.years)}</span></div>${c.beats.map(beat).join('')}`).join('');
