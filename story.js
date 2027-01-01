@@ -1,6 +1,6 @@
 // The story page reads this file. Change "fresh" (what is new), "made", "left" (what remains) and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
- "updated": "31 December 2026, evening",
+ "updated": "1 January 2027",
  "fresh": [
   {
    "t": "A new city",
@@ -84,7 +84,7 @@ STORY = {
   },
   {
    "t": "The wedding, finished",
-   "s": "Khodeja wears a red sari with a gold border and glass bangles. Ershad sings, and his fingers rest on the keys of a harmonium.",
+   "s": "Khodeja wears a red sari with a gold border and glass bangles, and her parted hair shows in front. Ershad sings, and his fingers rest on the keys of a harmonium.",
    "pic": [
     "img/wedding-song.jpg",
     "Khodeja and Ershad on their wedding day"
@@ -130,13 +130,13 @@ STORY = {
   ],
   [
    "Tested so far",
-   "Automatic tests played all 21 parts, 10 missions and 11 short scenes, from start to end twice without a fault. By hand, two missions have been played."
+   "Automatic tests played all 21 parts, 10 missions and 11 short scenes, from start to end three times without a fault. By hand, two missions, three short scenes and two street fights have been played."
   ]
  ],
  "left": [
   [
    "Before the next version",
-   "Repair the last small faults in clothes and hands. Try the fight, the boat and the climbing with real hands on the keys. Listen to the voices and the animal sounds."
+   "Try the new fight and everything else with real hands on the keys, and listen to the sounds and voices by ear."
   ],
   [
    "To make it better",
@@ -963,11 +963,11 @@ STORY = {
      "bn": "উকিল",
      "y": "6 April 1998",
      "k": "real",
-     "s": "He suspects a young lawyer, Fatik, and has him telephoned. We stay on the hand and the telephone. His body was never found.",
+     "s": "He suspects a young lawyer, Fatik, and has him telephoned. We see her hand, the telephone and her face. His body was never found.",
      "sc": [
       18
      ],
-     "why": "A man is called to his death by an ordinary telephone call. We see only a hand and a telephone. Khodeja must sound normal, and the young lawyer kindly says he will come at once.",
+     "why": "A man is called to his death by an ordinary telephone call. We see only Khodeja and the telephone, and a man standing behind her. She must sound normal, and the young lawyer kindly says he will come at once.",
      "do": "You watch. There is nothing you can do.",
      "who": [
       [
