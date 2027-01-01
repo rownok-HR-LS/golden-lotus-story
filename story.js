@@ -67,11 +67,35 @@ STORY = {
    ]
   },
   {
+   "t": "The cast net",
+   "s": "Stand up in the nouka, gather the net, swing and throw. The camera moves behind his shoulder so you see it fly. It opens in the air, sinks into the brown water, and comes up with bata, tengra or prawns. You sell the catch at the landing.",
+   "pic": [
+    "img/net.jpg",
+    "Ershad throws the net on the Rupsha"
+   ]
+  },
+  {
    "t": "Animals",
    "s": "Cows and goats graze in the yards and hens scratch around the stoves. Dogs and crows live in the streets, and they move off when you come too fast.",
    "pic": [
     "img/animals.jpg",
     "A cow, a goat and hens beside a kitchen"
+   ]
+  },
+  {
+   "t": "Faces of the town",
+   "s": "All 29 townspeople have real hair, moustaches, beards and lashes now, and no two neighbours look alike. Khodeja, the bride and the women of the town have faces of their own, with full brows and kajal on their eyes.",
+   "pic": [
+    "img/faces.jpg",
+    "Khodeja, a woman of the town, and two men at the wedding"
+   ]
+  },
+  {
+   "t": "Hands that live",
+   "s": "Everyone has new hands with real nails and fingers that rest loosely. When people speak, their hands move with their words, as they do in life.",
+   "pic": [
+    "img/hands.jpg",
+    "Hands at rest, and a man who talks with his hands"
    ]
   },
   {
@@ -118,7 +142,7 @@ STORY = {
   ],
   [
    "Things to do in the city",
-   "Walk, run and climb. Ride a rickshaw, row a nouka, take people across for pay, play lathi khela, carry sacks for pay, drink tea, face four street gangs, and use the map to travel."
+   "Walk, run and climb. Ride a rickshaw, row a nouka, throw a fishing net, take people across for pay, play lathi khela, carry sacks for pay, drink tea, face four street gangs, and use the map to travel."
   ],
   [
    "Skills and his own men",
@@ -130,13 +154,13 @@ STORY = {
   ],
   [
    "Tested so far",
-   "Automatic tests played all 21 parts, 10 missions and 11 short scenes, from start to end three times without a fault. By hand, two missions, three short scenes and two street fights have been played."
+   "Automatic tests played all 21 parts, 10 missions and 11 short scenes, from start to end without a fault, the last time on 1 January with the new hands, the new women and the cast net. By hand, two missions, three short scenes and two street fights have been played."
   ]
  ],
  "left": [
   [
    "Before the next version",
-   "Try the new fight and everything else with real hands on the keys, and listen to the sounds and voices by ear."
+   "Try the new fight and everything else with real hands on the keys, and listen to the sounds and voices by ear. Repair small faults that show only very close: sleeves over the hands when arms go high, small gaps in a lungi's folds when a man sits."
   ],
   [
    "To make it better",
