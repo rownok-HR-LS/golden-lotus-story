@@ -1,7 +1,15 @@
 // The story page reads this file. Change "fresh" (what is new), "made", "left" (what remains) and each mission's place, people and play (0 not started, 1 partly, 2 finished).
 STORY = {
- "updated": "1 January 2027",
+ "updated": "2 January 2027",
  "fresh": [
+  {
+   "t": "A menu, and saved games",
+   "s": "The game opens on the river at dusk with Continue, New game, Load game, Settings and Quit. Esc pauses it: there you can save in three places, load, or change the settings. The game also saves by itself after every mission and every few minutes. In Settings you choose Bangla, English or both, the picture, the sound, and every key.",
+   "pic": [
+    "img/menu.jpg",
+    "The title screen over the river at dusk"
+   ]
+  },
   {
    "t": "A new city",
    "s": "4,333 houses of twenty kinds, from thatch huts to shops with balconies. Plaster has broken off, brick shows, and washing hangs on the roofs.",
@@ -143,6 +151,10 @@ STORY = {
   [
    "Things to do in the city",
    "Walk, run and climb. Ride a rickshaw, row a nouka, throw a fishing net, take people across for pay, play lathi khela, carry sacks for pay, drink tea, face four street gangs, and use the map to travel."
+  ],
+  [
+   "A menu and saves",
+   "A title screen and an Esc menu like in other big games: three save places and one that saves by itself, in Bangla and English. Settings for the picture, the sound, the mouse and every key."
   ],
   [
    "Skills and his own men",
